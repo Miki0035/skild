@@ -65,10 +65,10 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                 <Crosshair />
               </div>
             </header>
+            <main>
+              <div className="frame">{children}</div>
+            </main>
           </div>
-          <main>
-            <div className="frame">{children}</div>
-          </main>
           <TanStackDevtools
             config={{
               position: "bottom-right",
