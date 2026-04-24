@@ -1,0 +1,17 @@
+# This is a file for you to write an un-named mutation.
+# Only one un-named mutation is allowed per file.
+mutation {
+  skill_insert(
+    data: {
+      id: "11111111222233334444555555555555"
+      authorClerkId: "user_3Clk9Fvl8oPqCzASQ0zdrYBDFBz"
+      createdAt: "2026-04-24T18:14:08.323Z"
+      description: "Generates code snippets from natural language prompts."
+      installCommand: "npm install @skild/write-code"
+      promptConfig: "You are a professional software developer"
+      tags: ["codegen", "assistant"]
+      title: "Write Code"
+      usageExample: "Review code and optimize"
+    }
+  )
+}

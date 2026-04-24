@@ -1,0 +1,27 @@
+[debug] [2026-04-24T18:28:44.904Z] ----------------------------------------------------------------------
+[debug] [2026-04-24T18:28:44.912Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\DerejeTessema\AppData\Local\npm-cache\_npx\ba4f1959e38407b5\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --project skild-1f91d
+[debug] [2026-04-24T18:28:44.913Z] CLI Version:   15.15.0
+[debug] [2026-04-24T18:28:44.913Z] Platform:      win32
+[debug] [2026-04-24T18:28:44.914Z] Node Version:  v22.14.0
+[debug] [2026-04-24T18:28:44.914Z] Time:          Fri Apr 24 2026 21:28:44 GMT+0300 (East Africa Time)
+[debug] [2026-04-24T18:28:44.914Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-24T18:28:49.429Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-24T18:28:49.429Z] > authorizing via signed-in user (adissabebab344@gmail.com)
+[info] i  emulators: Starting emulators: dataconnect {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: dataconnect"}}
+[debug] [2026-04-24T18:28:49.468Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[warn] !  dataconnect: postgres server for dataconnect unable to start on port 5432, starting on 5433 instead. {"metadata":{"emulator":{"name":"dataconnect"},"message":"postgres server for dataconnect unable to start on port 5432, starting on 5433 instead."}}
+[debug] [2026-04-24T18:28:49.478Z] [dataconnect.postgres] postgres server for dataconnect only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-04-24T18:28:49.479Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"dataconnect":[{"address":"127.0.0.1","family":"IPv4","port":9399},{"address":"::1","family":"IPv6","port":9399}],"dataconnect.postgres":[{"address":"127.0.0.1","family":"IPv4","port":5433}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-04-24T18:28:49.484Z] Write emulator hub locator at C:\Users\DEREJE~1\AppData\Local\Temp\hub-skild-1f91d.json
+[debug] [2026-04-24T18:28:49.503Z] defaultcredentials: writing to file C:\Users\DerejeTessema\AppData\Roaming\firebase\adissabebab344_gmail_com_application_default_credentials.json
+[debug] [2026-04-24T18:28:49.599Z] I0424 21:28:49.588149   51860 control.go:100] [projects/emulator/locations/emulator/services/skild-1f91d-service 8b93] UpdateResources(): done
+Main schema: sources: schema\schema.gql [515B] 
+Connector "example": sources: 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0424 21:28:49.588149   51860 control.go:100] [projects/emulator/locations/emulator/services/skild-1f91d-service 8b93] UpdateResources(): done\nMain schema: sources: schema\\schema.gql [515B] \nConnector \"example\": sources: \n"}}
+[debug] [2026-04-24T18:28:49.600Z] defaultcredentials: writing to file C:\Users\DerejeTessema\AppData\Roaming\firebase\adissabebab344_gmail_com_application_default_credentials.json
+[debug] [2026-04-24T18:28:49.603Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-04-24T18:28:49.604Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-04-24T18:28:49.604Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\DerejeTessema\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.5.exe","args":["--logtostderr","-v=2","dev","--listen=127.0.0.1:9399,[::1]:9399","--config_dir=C:\\Users\\DerejeTessema\\Documents\\Code\\JavaScriptMastery\\skild\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\DerejeTessema\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.5.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=127.0.0.1:9399,[::1]:9399\",\"--config_dir=C:\\\\Users\\\\DerejeTessema\\\\Documents\\\\Code\\\\JavaScriptMastery\\\\skild\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[info] i  dataconnect: Started up Postgres server, listening on {"address":"127.0.0.1","family":"IPv4","port":5433} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Started up Postgres server, listening on {\"address\":\"127.0.0.1\",\"family\":\"IPv4\",\"port\":5433}"}}
