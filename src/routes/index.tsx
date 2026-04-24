@@ -1,11 +1,32 @@
 import SkillCard from "#/components/SkillCard";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Terminal } from "lucide-react";
-import { dummySkills } from "@/constants/index";
+import { createServerFn } from "@tanstack/react-start";
+import { getSkills } from "#/dataconnect-generated";
+import { dataConnect } from "#/lib/firebase";
 
-export const Route = createFileRoute("/")({ component: App });
+const getSkillsFn = createServerFn({ method: "GET" }).handler(async () => {
+  try {
+    // fetch data from data connect
+    const { data } = await getSkills(dataConnect, {
+      searchTerm: "",
+      limit: 10,
+    });
+    return data.skills;
+  } catch (error) {
+    console.error(`Error getting skills`, error);
+    return [];
+  }
+});
+
+export const Route = createFileRoute("/")({
+  component: App,
+  loader: () => getSkillsFn(),
+});
 
 function App() {
+  const skills = Route.useLoaderData();
+
   return (
     <div id="home">
       <section className="hero">
@@ -37,9 +58,9 @@ function App() {
           <p>Latest skills loaded from Firestore in descending order.</p>
         </div>
         <div>
-          {dummySkills.length > 0 ? (
+          {skills.length > 0 ? (
             <div className="skills-grid">
-              {dummySkills.map((skill) => (
+              {skills.map((skill) => (
                 <SkillCard key={skill.id} {...skill} />
               ))}
             </div>
